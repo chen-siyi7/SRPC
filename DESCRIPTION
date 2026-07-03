@@ -1,0 +1,25 @@
+Package: SRPC
+Type: Package
+Title: Small-panel Reference-LD Correction for Summary-Statistic
+        Inference
+Version: 0.1.0
+Authors@R: person("Siyi", "Chen", role = c("aut", "cre"),
+    email = "first.last@example.edu")
+Description: Tools for valid and powerful inference from GWAS summary statistics
+    when the linkage-disequilibrium matrix is estimated from a small reference
+    panel. The reference-panel correlation matrix is denoised by a random-matrix
+    (Marchenko-Pastur) step, and the regularization is propagated into a
+    panel-aware variance so that type-I error is controlled while recovering the
+    power lost to a naive plug-in inverse. Applies generically to
+    transcriptome-wide association tests, Mendelian randomization with correlated
+    instruments, and joint or conditional effect reconstruction.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: stats
+Suggests: testthat
+RoxygenNote: 7.2.3
+NeedsCompilation: no
+Packaged: 2026-06-11 22:21:40 UTC; root
+Author: Siyi Chen [aut, cre]
+Maintainer: Siyi Chen <first.last@example.edu>
